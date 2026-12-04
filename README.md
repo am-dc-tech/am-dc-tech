@@ -52,7 +52,7 @@ Hands-on labs and projects with screenshots/images and step-by-step walkthrough.
 
 | Project | Notes |
 |---|---|
-| [Microsoft Entra Security Lab](https://github.com/am-dc-tech/Microsoft-Entra-M365-Security-Lab) |Microsoft Entra ID and Microsoft Defender to practice identity management, access control, and log analysis.|
+| [Microsoft Defender](https://github.com/am-dc-tech/Microsoft-Entra-M365-Security-Lab) |Microsoft Entra ID and Microsoft Defender to practice identity management, access control, and log analysis.|
 
 ## 🖥️ Remote Desktop Protocol Lab
 
